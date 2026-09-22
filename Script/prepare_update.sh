@@ -4,7 +4,7 @@ set -euo pipefail
 
 readonly repository_root="${0:A:h:h}"
 readonly default_sparkle_bin="${repository_root:h}/flick-app/Tuist/.build/artifacts/sparkle/Sparkle/bin"
-readonly download_url_prefix="https://flickplanner.github.io/flick-releases/updates/"
+readonly download_url_prefix="https://thepawtaskteam.github.io/flick-releases/updates/"
 readonly product_link="https://www.flickplanner.com"
 readonly expected_bundle_id="com.pawtask"
 readonly expected_team_id="97247339Z3"

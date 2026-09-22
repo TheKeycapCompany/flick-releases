@@ -3,10 +3,10 @@
 set -euo pipefail
 
 readonly repository_root="${0:A:h:h}"
-readonly appcast_url="https://flickplanner.github.io/flick-releases/updates/appcast.xml"
+readonly appcast_url="https://thepawtaskteam.github.io/flick-releases/updates/appcast.xml"
 readonly local_appcast="$repository_root/updates/appcast.xml"
 
-temporary_appcast="$(mktemp /tmp/flick-live-appcast.XXXXXX.xml)"
+temporary_appcast="$(mktemp /tmp/flick-live-appcast.XXXXXX)"
 
 cleanup() {
     rm -f -- "$temporary_appcast"
