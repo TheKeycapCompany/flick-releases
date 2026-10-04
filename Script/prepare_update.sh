@@ -4,7 +4,7 @@ set -euo pipefail
 
 readonly repository_root="${0:A:h:h}"
 readonly default_sparkle_bin="${repository_root:h}/flick-app/Tuist/.build/artifacts/sparkle/Sparkle/bin"
-readonly download_url_prefix="https://thepawtaskteam.github.io/flick-releases/updates/"
+readonly download_url_prefix="https://thekeystrokecompany.github.io/flick-releases/updates/"
 readonly product_link="https://www.flickplanner.com"
 readonly expected_bundle_id="com.pawtask"
 readonly expected_team_id="97247339Z3"
@@ -102,6 +102,16 @@ if [[ "$build_version" != <-> || "$build_version" -lt "$recovery_build" ]]; then
     echo "error: CFBundleVersion must be an integer greater than or equal to $recovery_build." >&2
     exit 1
 fi
+python3 - "$repository_root/updates/appcast.xml" "$build_version" <<'PYTHON'
+import sys
+import xml.etree.ElementTree as ElementTree
+
+sparkle = "{http://www.andymatuschak.org/xml-namespaces/sparkle}"
+items = ElementTree.parse(sys.argv[1]).findall("./channel/item")
+previous_build = max((int(item.findtext(f"{sparkle}version")) for item in items), default=0)
+if int(sys.argv[2]) <= previous_build:
+    raise SystemExit(f"New build {sys.argv[2]} must be greater than published build {previous_build}.")
+PYTHON
 if [[ -z "$marketing_version" || -z "$minimum_system" ]]; then
     echo "error: The app must declare marketing and minimum-system versions." >&2
     exit 1
