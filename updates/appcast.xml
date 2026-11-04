@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Flick</title>
         <item>
-            <title>2.2.2</title>
-            <pubDate>Sun, 04 Oct 2026 20:03:56 -0300</pubDate>
+            <title>3.0.0</title>
+            <pubDate>Tue, 03 Nov 2026 23:49:53 -0300</pubDate>
             <link>https://www.flickplanner.com</link>
-            <sparkle:version>688</sparkle:version>
-            <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+            <sparkle:version>689</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://thekeystrokecompany.github.io/flick-releases/updates/Flick-2.2.2.dmg" length="74559334" type="application/octet-stream" sparkle:edSignature="Yygesr+oj5Aw9sXOsMKNTO7v3CzETqq17wMvGxkw+yKAsGjq0atk/NJw/sNP40RsPLjwBBidM6V8eAzwXBMNDA=="></enclosure>
+            <enclosure url="https://thekeystrokecompany.github.io/flick-releases/updates/Flick-3.0.0.dmg" length="103343653" type="application/octet-stream" sparkle:edSignature="izIS862eRfE5J8zxWb/Rosf2d9IShgxrK4wAWRht3VNhcHuG11oQ6vSP+XODvKEtNClKOIFBAQOcigk1LtCRBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0H21IWr4Wou4yDRIcx+eLH4LZxXNeaMU9XQXjrWxd7JMBZevVJ444jO4NhbXqxpKcmOzEfUtijf0lMUTQdb0DA==
-length: 1091
+edSignature: MatLd8v6S6iEH1E0ixVsced+2xl+31Buc8lcxEpNI3iwJdm4xQ4Y0vZBIys/s8G9Fno56dHAmbFnLtdCTbuoCA==
+length: 1092
 -->
