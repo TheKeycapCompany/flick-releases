@@ -18,7 +18,7 @@ SPARKLE_NAMESPACE = "http://www.andymatuschak.org/xml-namespaces/sparkle"
 SPARKLE_ATTRIBUTE = f"{{{SPARKLE_NAMESPACE}}}"
 SIGNATURE_PATTERN = re.compile(rb"edSignature:\s*([A-Za-z0-9+/=]+)")
 SYSTEM_VERSION_PATTERN = re.compile(r"^\d+\.\d+(?:\.\d+)?$")
-DOWNLOAD_URL_PREFIX = "https://thekeystrokecompany.github.io/flick-releases/updates/"
+DOWNLOAD_URL_PREFIX = "https://thekeycapcompany.github.io/flick-releases/updates/"
 RECOVERY_BUILD = 3
 WEEKDAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 

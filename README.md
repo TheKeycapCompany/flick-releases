@@ -2,11 +2,11 @@
 
 This repository publishes Flick Planner's Sparkle appcast and current notarized DMG through GitHub Pages:
 
-- Appcast: `https://thekeystrokecompany.github.io/flick-releases/updates/appcast.xml`
-- Updates: `https://thekeystrokecompany.github.io/flick-releases/updates/`
-- Website download: `https://github.com/TheKeystrokeCompany/flick-releases/releases/latest/download/Flick.dmg`
+- Appcast: `https://thekeycapcompany.github.io/flick-releases/updates/appcast.xml`
+- Updates: `https://thekeycapcompany.github.io/flick-releases/updates/`
+- Website download: `https://github.com/TheKeycapCompany/flick-releases/releases/latest/download/Flick.dmg`
 
-Flick 3.0.0 uses direct-distribution build 689. Future notarized builds must be greater than the current
+Flick 3.0.3 uses direct-distribution build 795. Future notarized builds must be greater than the current
 appcast build; `prepare_update.sh` rejects equal or older builds before generating a replacement feed.
 
 The organization rename did not redirect GitHub Pages. As verified on October 4, 2026, both

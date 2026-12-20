@@ -3,7 +3,7 @@
 set -euo pipefail
 
 readonly repository_root="${0:A:h:h}"
-readonly appcast_url="https://thekeystrokecompany.github.io/flick-releases/updates/appcast.xml"
+readonly appcast_url="https://thekeycapcompany.github.io/flick-releases/updates/appcast.xml"
 readonly local_appcast="$repository_root/updates/appcast.xml"
 
 temporary_appcast="$(mktemp /tmp/flick-live-appcast.XXXXXX)"
